@@ -1,6 +1,6 @@
 # Hi, I'm Noé 👋
 
-Biotechnology graduate studying an MSc in Bioinformatics. I build reproducible pipelines for genomics, structural bioinformatics and bioactivity prediction.
+Biotechnology graduate studying an MSc in Bioinformatics. I build reproducible pipelines for genomics, structural bioinformatics and bioactivity prediction, often using Claude Code and other AI coding assistants.
 
 ### Projects
 
@@ -16,4 +16,4 @@ Python · R · Bash · Git · Galaxy · RNA-seq · Phylogenetics · Molecular do
 
 [LinkedIn](https://www.linkedin.com/in/noé-paredes-alfonso) · [Email](mailto:noeparedesalf@gmail.com)
 
-📍 Murcia, Spain. Open to junior roles and paid internships.
+📍 Orihuela, Spain. Open to junior roles and paid internships.
